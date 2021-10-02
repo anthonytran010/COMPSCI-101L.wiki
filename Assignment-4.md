@@ -6,4 +6,4 @@ Code
 
 Results
 
-https://github.com/anthonytran010/COMPSCI-101L/blob/main/Results/Assignment%204/Assign4%20results.png
+![](https://github.com/anthonytran010/COMPSCI-101L/blob/main/Results/Assignment%204/Assign4%20results.png)
